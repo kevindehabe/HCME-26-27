@@ -15608,7 +15608,7 @@ DTSTART;TZID=Europe/Berlin:20261128T200000
 DTEND;TZID=Europe/Berlin:20261128T220000
 SUMMARY:SG Heuchelb. – HC Metter-Enz
 LOCATION:Eichbotthalle\, Schwaigerner Str. 45\, 74211 Leingarten
-DESCRIPTION:Spielnummer 100733\nLiveticker: wird zum Spielstart ergänzt.\nSpielbericht (PDF): wird ergänzt\, sobald Handball4all ihn bereitstellt.
+DESCRIPTION:Spielnummer 100733\nLiveticker: https://spo.handball4all.de/service/ticker/index.html?token=9db67a7ab264be00ceeffa2b801278bb\nSpielbericht (PDF): wird ergänzt\, sobald Handball4all ihn bereitstellt.
 END:VEVENT
 BEGIN:VEVENT
 UID:9450791@handball4all.de
