@@ -20812,7 +20812,7 @@ DTSTART;TZID=Europe/Berlin:20261128T180000
 DTEND;TZID=Europe/Berlin:20261128T200000
 SUMMARY:SG SchoBott 3 – HC Metter-Enz
 LOCATION:Langhanshalle\, Albert-Einstein-Straße 20\, 71717 Beilstein
-DESCRIPTION:Spielnummer 100175\nLiveticker: wird zum Spielstart ergänzt.\nSpielbericht (PDF): wird ergänzt\, sobald Handball4all ihn bereitstellt.
+DESCRIPTION:Spielnummer 100175\nLiveticker: https://spo.handball4all.de/service/ticker/index.html?token=265e2d9079deea001d452fb90ef3dfe7\nSpielbericht (PDF): wird ergänzt\, sobald Handball4all ihn bereitstellt.
 END:VEVENT
 BEGIN:VEVENT
 UID:9448816@handball4all.de
