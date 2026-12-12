@@ -23399,7 +23399,7 @@ DTSTART;TZID=Europe/Berlin:20261212T160000
 DTEND;TZID=Europe/Berlin:20261212T180000
 SUMMARY:SV K'westheim 3 – HC Metter-Enz
 LOCATION:Sporthalle Ost\, Theodor-Heuss-Straße 6\, 70806 Kornwestheim
-DESCRIPTION:Spielnummer 100184\nLiveticker: wird zum Spielstart ergänzt.\nSpielbericht (PDF): wird ergänzt\, sobald Handball4all ihn bereitstellt.
+DESCRIPTION:Spielnummer 100184\nLiveticker: https://spo.handball4all.de/service/ticker/index.html?token=1c24e48943f6e1c65b747a238671a318\nSpielbericht (PDF): wird ergänzt\, sobald Handball4all ihn bereitstellt.
 END:VEVENT
 BEGIN:VEVENT
 UID:9449046@handball4all.de
