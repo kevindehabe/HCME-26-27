@@ -18226,7 +18226,7 @@ DTSTART;TZID=Europe/Berlin:20261213T150000
 DTEND;TZID=Europe/Berlin:20261213T170000
 SUMMARY:SU Neckarsulm 3 – HC Metter-Enz
 LOCATION:Sulmhalle\, Saarstraße 20\, 74172 Neckarsulm
-DESCRIPTION:Spielnummer 100743\nLiveticker: wird zum Spielstart ergänzt.\nSpielbericht (PDF): wird ergänzt\, sobald Handball4all ihn bereitstellt.
+DESCRIPTION:Spielnummer 100743\nLiveticker: https://spo.handball4all.de/service/ticker/index.html?token=74981fab16cc534ee08f4a29b081900a\nSpielbericht (PDF): wird ergänzt\, sobald Handball4all ihn bereitstellt.
 END:VEVENT
 BEGIN:VEVENT
 UID:9450966@handball4all.de
